@@ -57,7 +57,7 @@ body:
         - Growth
         - Impact
     validations:
-      required: false
+      required: true
 
   - type: textarea
     attributes:
