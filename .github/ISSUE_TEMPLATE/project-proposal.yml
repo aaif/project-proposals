@@ -50,8 +50,8 @@ body:
   - type: dropdown
     id: preferred_stage
     attributes:
-      label: Preferred Lifecycle Stage (if known)
-      description: "Optional preference. Review the Project Lifecycle Policy before selecting a stage; the TC recommends the initial stage and the GB confirms it on approval."
+      label: Preferred Lifecycle Stage
+      description: "Review the Project Lifecycle Policy before selecting a stage. The TC votes on the stage you submit. If the TC determines the project is a better fit for a different stage, it will decline the proposal and ask you to resubmit under the recommended stage."
       options:
         - Sandbox
         - Growth
